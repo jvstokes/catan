@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="6 40 352 324" width="493" height="454" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#3a3a38"/>
+    </marker>
+    <style>
+      .m { font-family: Georgia, 'Times New Roman', serif; font-style: italic; }
+      .n { font-size: 12px; fill: #55554f; }
+      .h { font-size: 13.5px; font-weight: 700; fill: #1f1f1d; }
+    </style>
+  </defs>
+  <rect x="6" y="40" width="352" height="324" rx="10" fill="#ffffff"/>
+  <rect x="60" y="56" width="280" height="64" rx="8" fill="#ffffff" stroke="#3a3a38" stroke-width="1.4"/>
+  <text x="76" y="82" class="h">Network</text>
+  <text x="76" y="104" font-size="13" fill="#1f1f1d"><tspan class="m">f</tspan><tspan class="m" font-size="10" dy="4">θ</tspan><tspan dy="-4">(</tspan><tspan class="m">s</tspan>) → prior <tspan class="m">p</tspan> over moves, value <tspan class="m">v</tspan></text>
+
+  <line x1="200" y1="120" x2="200" y2="166" stroke="#3a3a38" stroke-width="1.4" marker-end="url(#arrow)"/>
+  <text x="212" y="148" class="n">priors and leaf values</text>
+
+  <rect x="60" y="170" width="280" height="64" rx="8" fill="#ffffff" stroke="#3a3a38" stroke-width="1.4"/>
+  <text x="76" y="196" class="h">Self-play with search</text>
+  <text x="76" y="218" font-size="13" fill="#1f1f1d">256 simulations at every decision</text>
+
+  <line x1="200" y1="234" x2="200" y2="280" stroke="#3a3a38" stroke-width="1.4" marker-end="url(#arrow)"/>
+  <text x="212" y="262" class="n">one row per decision</text>
+
+  <rect x="60" y="284" width="280" height="64" rx="8" fill="#ffffff" stroke="#3a3a38" stroke-width="1.4"/>
+  <text x="76" y="310" class="h">Training rows</text>
+  <text x="76" y="332" font-size="13" fill="#1f1f1d">(<tspan class="m">s</tspan>, <tspan class="m">π′</tspan>, <tspan class="m">G</tspan>): position, search policy, return</text>
+
+  <path d="M60 316 H34 V88 H56" fill="none" stroke="#3a3a38" stroke-width="1.4" marker-end="url(#arrow)"/>
+  <text x="24" y="202" class="n" text-anchor="middle" transform="rotate(-90 24 202)">gradient steps on <tspan class="m">θ</tspan></text>
+</svg>

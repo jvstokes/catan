@@ -1,0 +1,18 @@
+{
+ "kind": "hex",
+ "net": {
+  "d": 64,
+  "dg": 128,
+  "hid": 64,
+  "blocks": 6,
+  "global_every": 2,
+  "head": 144,
+  "aux_heads": false,
+  "priv_critic": false,
+  "critic_detach": false,
+  "layout": "dense"
+ },
+ "params": 487335,
+ "obs_version": 2,
+ "iter": 200
+}

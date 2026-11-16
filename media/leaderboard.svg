@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 444" width="760" height="444" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="760" height="444" rx="10" fill="#ffffff"/>
+<g font-size="12" fill="#55554f"><text x="40" y="44">rank</text><text x="110" y="44">player</text><text x="520" y="44" text-anchor="end">rating</text><text x="720" y="44" text-anchor="end">won / lost</text></g>
+<rect x="24" y="65" width="712" height="50" fill="#fbe1d6"/>
+<line x1="24" y1="64" x2="736" y2="64" stroke="#cfccc3"/>
+<text x="40" y="96" font-size="14" fill="#55554f" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">1</text>
+<text x="110" y="96" font-size="16" font-weight="700" fill="#1f1f1d">jackson_stokes</text>
+<text x="520" y="96" font-size="15" font-weight="700" fill="#1f1f1d" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">3201</text>
+<text x="720" y="96" font-size="15" fill="#1f1f1d" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">58 / 21</text>
+<line x1="24" y1="116" x2="736" y2="116" stroke="#cfccc3"/>
+<text x="40" y="148" font-size="14" fill="#55554f" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">2</text>
+<text x="110" y="148" font-size="16" font-weight="400" fill="#1f1f1d">jasondong2001</text>
+<text x="520" y="148" font-size="15" font-weight="400" fill="#1f1f1d" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">3200</text>
+<text x="720" y="148" font-size="15" fill="#1f1f1d" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">5 / 0</text>
+<line x1="24" y1="168" x2="736" y2="168" stroke="#cfccc3"/>
+<text x="40" y="200" font-size="14" fill="#55554f" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">3</text>
+<text x="110" y="200" font-size="16" font-weight="400" fill="#1f1f1d">0xShitTrader</text>
+<text x="520" y="200" font-size="15" font-weight="400" fill="#1f1f1d" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">3200</text>
+<text x="524" y="193" font-size="10" fill="#55554f">p</text>
+<text x="720" y="200" font-size="15" fill="#1f1f1d" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">3 / 0</text>
+<line x1="24" y1="220" x2="736" y2="220" stroke="#cfccc3"/>
+<text x="40" y="252" font-size="14" fill="#55554f" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">4</text>
+<text x="110" y="252" font-size="16" font-weight="400" fill="#1f1f1d">heyitaki</text>
+<text x="520" y="252" font-size="15" font-weight="400" fill="#1f1f1d" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">3200</text>
+<text x="524" y="245" font-size="10" fill="#55554f">p</text>
+<text x="720" y="252" font-size="15" fill="#1f1f1d" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">1 / 0</text>
+<line x1="24" y1="272" x2="736" y2="272" stroke="#cfccc3"/>
+<text x="40" y="304" font-size="14" fill="#55554f" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">5</text>
+<text x="110" y="304" font-size="16" font-weight="400" fill="#1f1f1d">jiyuan_dong</text>
+<text x="520" y="304" font-size="15" font-weight="400" fill="#1f1f1d" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">3200</text>
+<text x="524" y="297" font-size="10" fill="#55554f">p</text>
+<text x="720" y="304" font-size="15" fill="#1f1f1d" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">1 / 0</text>
+<line x1="24" y1="324" x2="736" y2="324" stroke="#cfccc3"/>
+<text x="40" y="356" font-size="14" fill="#55554f" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">6</text>
+<text x="110" y="356" font-size="16" font-weight="400" fill="#1f1f1d">613owen</text>
+<text x="520" y="356" font-size="15" font-weight="400" fill="#1f1f1d" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">3013</text>
+<text x="720" y="356" font-size="15" fill="#1f1f1d" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">55 / 48</text>
+<line x1="24" y1="376" x2="736" y2="376" stroke="#cfccc3"/>
+<text x="40" y="408" font-size="14" fill="#55554f" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">7</text>
+<text x="110" y="408" font-size="16" font-weight="700" fill="#1f1f1d">VINCO</text>
+<text x="520" y="408" font-size="15" font-weight="700" fill="#1f1f1d" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">3000</text>
+<text x="720" y="408" font-size="15" fill="#1f1f1d" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">420 / 177</text>
+<line x1="24" y1="428" x2="736" y2="428" stroke="#cfccc3"/></svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 390" width="700" height="390" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="700" height="390" rx="10" fill="#ffffff"/>
+<text x="250" y="44" font-size="13" fill="#1f1f1d" font-weight="600" text-anchor="end">Build a settlement</text>
+<rect x="262" y="30" width="280.8" height="20" rx="2" fill="#2f6fd0"/>
+<text x="550.8" y="45" font-size="12.5" fill="#1f1f1d" font-weight="700" text-anchor="start">54</text>
+<text x="250" y="78" font-size="13" fill="#1f1f1d" font-weight="600" text-anchor="end">Upgrade to a city</text>
+<rect x="262" y="64" width="280.8" height="20" rx="2" fill="#2f6fd0"/>
+<text x="550.8" y="79" font-size="12.5" fill="#1f1f1d" font-weight="700" text-anchor="start">54</text>
+<text x="250" y="112" font-size="13" fill="#1f1f1d" font-weight="600" text-anchor="end">Build a road</text>
+<rect x="262" y="98" width="374.4" height="20" rx="2" fill="#2f6fd0"/>
+<text x="644.4000000000001" y="113" font-size="12.5" fill="#1f1f1d" font-weight="700" text-anchor="start">72</text>
+<text x="250" y="146" font-size="13" fill="#1f1f1d" font-weight="600" text-anchor="end">Move the robber</text>
+<rect x="262" y="132" width="98.8" height="20" rx="2" fill="#d2542c"/>
+<text x="368.8" y="147" font-size="12.5" fill="#1f1f1d" font-weight="700" text-anchor="start">19</text>
+<text x="250" y="180" font-size="13" fill="#1f1f1d" font-weight="600" text-anchor="end">Trade with the bank</text>
+<rect x="262" y="166" width="104.0" height="20" rx="2" fill="#8a8a84"/>
+<text x="374.0" y="181" font-size="12.5" fill="#1f1f1d" font-weight="700" text-anchor="start">20</text>
+<text x="250" y="214" font-size="13" fill="#1f1f1d" font-weight="600" text-anchor="end">Play a development card</text>
+<rect x="262" y="200" width="114.4" height="20" rx="2" fill="#8a8a84"/>
+<text x="384.4" y="215" font-size="12.5" fill="#1f1f1d" font-weight="700" text-anchor="start">22</text>
+<text x="250" y="248" font-size="13" fill="#1f1f1d" font-weight="600" text-anchor="end">Discard a card</text>
+<rect x="262" y="234" width="26.0" height="20" rx="2" fill="#8a8a84"/>
+<text x="296.0" y="249" font-size="12.5" fill="#1f1f1d" font-weight="700" text-anchor="start">5</text>
+<text x="250" y="282" font-size="13" fill="#1f1f1d" font-weight="600" text-anchor="end">Buy a development card</text>
+<rect x="262" y="268" width="5.2" height="20" rx="2" fill="#8a8a84"/>
+<text x="275.2" y="283" font-size="12.5" fill="#1f1f1d" font-weight="700" text-anchor="start">1</text>
+<text x="250" y="316" font-size="13" fill="#1f1f1d" font-weight="600" text-anchor="end">Roll the dice</text>
+<rect x="262" y="302" width="5.2" height="20" rx="2" fill="#8a8a84"/>
+<text x="275.2" y="317" font-size="12.5" fill="#1f1f1d" font-weight="700" text-anchor="start">1</text>
+<text x="250" y="350" font-size="13" fill="#1f1f1d" font-weight="600" text-anchor="end">End the turn</text>
+<rect x="262" y="336" width="5.2" height="20" rx="2" fill="#8a8a84"/>
+<text x="275.2" y="351" font-size="12.5" fill="#1f1f1d" font-weight="700" text-anchor="start">1</text>
+</svg>

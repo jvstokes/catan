@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 990 196" width="990" height="196" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">
+<rect width="990" height="196" fill="#ffffff"/>
+<text x="10" y="16" font-size="11.5" fill="#222222" text-anchor="start" font-weight="700">one HexBlock, fused update kernels   total 5.67 ms   (15 kernels)</text>
+<line x1="70.0" y1="28" x2="70.0" y2="150" stroke="#e6e6e6"/>
+<text x="70.0" y="164" font-size="9.5" fill="#666666" text-anchor="middle" font-weight="400">0 ms</text>
+<line x1="130.0" y1="28" x2="130.0" y2="150" stroke="#e6e6e6"/>
+<text x="130.0" y="164" font-size="9.5" fill="#666666" text-anchor="middle" font-weight="400">1 ms</text>
+<line x1="190.0" y1="28" x2="190.0" y2="150" stroke="#e6e6e6"/>
+<text x="190.0" y="164" font-size="9.5" fill="#666666" text-anchor="middle" font-weight="400">2 ms</text>
+<line x1="250.0" y1="28" x2="250.0" y2="150" stroke="#e6e6e6"/>
+<text x="250.0" y="164" font-size="9.5" fill="#666666" text-anchor="middle" font-weight="400">3 ms</text>
+<line x1="310.0" y1="28" x2="310.0" y2="150" stroke="#e6e6e6"/>
+<text x="310.0" y="164" font-size="9.5" fill="#666666" text-anchor="middle" font-weight="400">4 ms</text>
+<line x1="370.0" y1="28" x2="370.0" y2="150" stroke="#e6e6e6"/>
+<text x="370.0" y="164" font-size="9.5" fill="#666666" text-anchor="middle" font-weight="400">5 ms</text>
+<line x1="430.0" y1="28" x2="430.0" y2="150" stroke="#e6e6e6"/>
+<text x="430.0" y="164" font-size="9.5" fill="#666666" text-anchor="middle" font-weight="400">6 ms</text>
+<line x1="490.0" y1="28" x2="490.0" y2="150" stroke="#e6e6e6"/>
+<text x="490.0" y="164" font-size="9.5" fill="#666666" text-anchor="middle" font-weight="400">7 ms</text>
+<line x1="550.0" y1="28" x2="550.0" y2="150" stroke="#e6e6e6"/>
+<text x="550.0" y="164" font-size="9.5" fill="#666666" text-anchor="middle" font-weight="400">8 ms</text>
+<line x1="610.0" y1="28" x2="610.0" y2="150" stroke="#e6e6e6"/>
+<text x="610.0" y="164" font-size="9.5" fill="#666666" text-anchor="middle" font-weight="400">9 ms</text>
+<line x1="670.0" y1="28" x2="670.0" y2="150" stroke="#e6e6e6"/>
+<text x="670.0" y="164" font-size="9.5" fill="#666666" text-anchor="middle" font-weight="400">10 ms</text>
+<line x1="730.0" y1="28" x2="730.0" y2="150" stroke="#e6e6e6"/>
+<text x="730.0" y="164" font-size="9.5" fill="#666666" text-anchor="middle" font-weight="400">11 ms</text>
+<line x1="790.0" y1="28" x2="790.0" y2="150" stroke="#e6e6e6"/>
+<text x="790.0" y="164" font-size="9.5" fill="#666666" text-anchor="middle" font-weight="400">12 ms</text>
+<line x1="850.0" y1="28" x2="850.0" y2="150" stroke="#e6e6e6"/>
+<text x="850.0" y="164" font-size="9.5" fill="#666666" text-anchor="middle" font-weight="400">13 ms</text>
+<line x1="910.0" y1="28" x2="910.0" y2="150" stroke="#e6e6e6"/>
+<text x="910.0" y="164" font-size="9.5" fill="#666666" text-anchor="middle" font-weight="400">14 ms</text>
+<line x1="970.0" y1="28" x2="970.0" y2="150" stroke="#e6e6e6"/>
+<text x="970.0" y="164" font-size="9.5" fill="#666666" text-anchor="middle" font-weight="400">15 ms</text>
+<text x="8" y="53" font-size="10.5" fill="#444444" text-anchor="start" font-weight="400">corner</text>
+<rect x="70" y="34" width="900.0" height="30" fill="#fafafa" stroke="#dddddd"/>
+<text x="8" y="91" font-size="10.5" fill="#444444" text-anchor="start" font-weight="400">tile</text>
+<rect x="70" y="72" width="900.0" height="30" fill="#fafafa" stroke="#dddddd"/>
+<text x="8" y="129" font-size="10.5" fill="#444444" text-anchor="start" font-weight="400">game</text>
+<rect x="70" y="110" width="900.0" height="30" fill="#fafafa" stroke="#dddddd"/>
+<rect x="70.0" y="34" width="39.8" height="30" fill="#e8a33d" stroke="#ffffff" stroke-width="0.6"><title>LayerNorm 0.663 ms</title></rect>
+<text x="73.0" y="53" font-size="10" fill="#111111" text-anchor="start" font-weight="400">Layer</text>
+<rect x="109.8" y="72" width="18.1" height="30" fill="#e8a33d" stroke="#ffffff" stroke-width="0.6"><title>LayerNorm 0.301 ms</title></rect>
+<rect x="127.8" y="110" width="10.6" height="30" fill="#e8a33d" stroke="#ffffff" stroke-width="0.6"><title>LayerNorm 0.177 ms</title></rect>
+<rect x="138.5" y="110" width="8.1" height="30" fill="#5b8ff9" stroke="#ffffff" stroke-width="0.6"><title>Linear 0.135 ms</title></rect>
+<rect x="146.6" y="34" width="46.0" height="30" fill="#5b8ff9" stroke="#ffffff" stroke-width="0.6"><title>Linear x3 0.766 ms</title></rect>
+<text x="149.6" y="53" font-size="10" fill="#111111" text-anchor="start" font-weight="400">Linear</text>
+<rect x="192.6" y="72" width="17.5" height="30" fill="#5b8ff9" stroke="#ffffff" stroke-width="0.6"><title>Linear x2 0.291 ms</title></rect>
+<rect x="210.0" y="34" width="62.6" height="30" fill="#e8684a" stroke="#ffffff" stroke-width="0.6"><title>NodeUpdate 1.043 ms</title></rect>
+<text x="213.0" y="53" font-size="10" fill="#111111" text-anchor="start" font-weight="400">NodeUpdat</text>
+<rect x="272.6" y="72" width="23.5" height="30" fill="#e8684a" stroke="#ffffff" stroke-width="0.6"><title>TileUpdate 0.392 ms</title></rect>
+<text x="275.6" y="91" font-size="10" fill="#111111" text-anchor="start" font-weight="400">Til</text>
+<rect x="296.1" y="34" width="31.0" height="30" fill="#5b8ff9" stroke="#ffffff" stroke-width="0.6"><title>Linear+Add 0.516 ms</title></rect>
+<text x="299.1" y="53" font-size="10" fill="#111111" text-anchor="start" font-weight="400">Line</text>
+<rect x="327.1" y="72" width="16.4" height="30" fill="#5b8ff9" stroke="#ffffff" stroke-width="0.6"><title>Linear+Add 0.274 ms</title></rect>
+<rect x="343.5" y="110" width="30.1" height="30" fill="#f6bd16" stroke="#ffffff" stroke-width="0.6"><title>Pool 0.502 ms</title></rect>
+<text x="346.5" y="129" font-size="10" fill="#111111" text-anchor="start" font-weight="400">Pool</text>
+<rect x="373.7" y="110" width="12.1" height="30" fill="#e8a33d" stroke="#ffffff" stroke-width="0.6"><title>LayerNorm 0.201 ms</title></rect>
+<rect x="385.7" y="110" width="8.0" height="30" fill="#5ad8a6" stroke="#ffffff" stroke-width="0.6"><title>GELU 0.134 ms</title></rect>
+<rect x="393.7" y="110" width="9.3" height="30" fill="#5b8ff9" stroke="#ffffff" stroke-width="0.6"><title>Linear 0.154 ms</title></rect>
+<rect x="403.0" y="110" width="7.4" height="30" fill="#c9c9c9" stroke="#ffffff" stroke-width="0.6"><title>Add 0.123 ms</title></rect>
+<rect x="70.0" y="176" width="11" height="11" fill="#e8a33d"/>
+<text x="85.0" y="186" font-size="10" fill="#222222" text-anchor="start" font-weight="400">LayerNorm</text>
+<rect x="155.9" y="176" width="11" height="11" fill="#5b8ff9"/>
+<text x="170.9" y="186" font-size="10" fill="#222222" text-anchor="start" font-weight="400">Linear</text>
+<rect x="223.5" y="176" width="11" height="11" fill="#5ad8a6"/>
+<text x="238.5" y="186" font-size="10" fill="#222222" text-anchor="start" font-weight="400">GELU</text>
+<rect x="278.9" y="176" width="11" height="11" fill="#c9c9c9"/>
+<text x="293.9" y="186" font-size="10" fill="#222222" text-anchor="start" font-weight="400">Add</text>
+<rect x="328.2" y="176" width="11" height="11" fill="#f6bd16"/>
+<text x="343.2" y="186" font-size="10" fill="#222222" text-anchor="start" font-weight="400">Pool</text>
+<rect x="383.6" y="176" width="11" height="11" fill="#e8684a"/>
+<text x="398.6" y="186" font-size="10" fill="#222222" text-anchor="start" font-weight="400">fused kernel</text>
+</svg>

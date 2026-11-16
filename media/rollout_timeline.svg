@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 292" width="620" height="292" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs><pattern id="idle" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#f1efe9"/><line x1="0" y1="0" x2="0" y2="6" stroke="#cfccc3" stroke-width="1.5"/></pattern></defs>
+<rect width="620" height="292" fill="#ffffff"/>
+<text x="30" y="36" font-size="13" fill="#1f1f1d" font-weight="600" text-anchor="start">Sequential</text>
+<text x="590" y="36" font-size="12" fill="#55554f" font-weight="400" text-anchor="end">131,000 decisions / s</text>
+<text x="30" y="66" font-size="11.5" fill="#55554f" font-weight="400" text-anchor="start">GPU</text>
+<text x="30" y="98" font-size="11.5" fill="#55554f" font-weight="400" text-anchor="start">CPU</text>
+<rect x="80" y="50" width="280.4" height="24" fill="url(#idle)"/>
+<rect x="80" y="82" width="280.4" height="24" fill="url(#idle)"/>
+<rect x="80" y="50" width="234.1" height="24" fill="#e3e1dc" stroke="#55554f"/>
+<text x="197.1" y="66.5" font-size="11.5" fill="#1f1f1d" font-weight="400" text-anchor="middle">evaluate all 4,096</text>
+<rect x="314.1" y="82" width="37.6" height="24" fill="#1f1f1d"/>
+<text x="306.1" y="98.5" font-size="11.5" fill="#1f1f1d" font-weight="400" text-anchor="end">step all games</text>
+<text x="30" y="156" font-size="13" fill="#1f1f1d" font-weight="600" text-anchor="start">Overlapped halves</text>
+<text x="590" y="156" font-size="12" fill="#55554f" font-weight="400" text-anchor="end">149,000 decisions / s</text>
+<text x="30" y="186" font-size="11.5" fill="#55554f" font-weight="400" text-anchor="start">GPU</text>
+<text x="30" y="218" font-size="11.5" fill="#55554f" font-weight="400" text-anchor="start">CPU</text>
+<rect x="80" y="170" width="246.8" height="24" fill="url(#idle)"/>
+<rect x="80" y="202" width="246.8" height="24" fill="url(#idle)"/>
+<rect x="80" y="170" width="119.4" height="24" fill="#fbe1d6" stroke="#d2542c"/>
+<text x="141.7" y="186.5" font-size="11.5" fill="#1f1f1d" font-weight="400" text-anchor="middle">half B</text>
+<rect x="203.4" y="170" width="119.4" height="24" fill="#dbe7fa" stroke="#2f6fd0"/>
+<text x="265.1" y="186.5" font-size="11.5" fill="#1f1f1d" font-weight="400" text-anchor="middle">half A</text>
+<rect x="81" y="202" width="18.8" height="24" fill="#2f6fd0"/>
+<text x="106.8" y="218.5" font-size="11.5" fill="#1f1f1d" font-weight="400" text-anchor="start">step half A</text>
+<rect x="204.4" y="202" width="18.8" height="24" fill="#d2542c"/>
+<text x="230.2" y="218.5" font-size="11.5" fill="#1f1f1d" font-weight="400" text-anchor="start">step half B</text>
+<line x1="80" y1="252" x2="460" y2="252" stroke="#3a3a38" stroke-width="1.2"/>
+<line x1="80" y1="252" x2="80" y2="257" stroke="#3a3a38" stroke-width="1.2"/><text x="80" y="272" font-size="11.5" fill="#55554f" font-weight="400" text-anchor="middle">0</text>
+<line x1="170" y1="252" x2="170" y2="257" stroke="#3a3a38" stroke-width="1.2"/><text x="170" y="272" font-size="11.5" fill="#55554f" font-weight="400" text-anchor="middle">10</text>
+<line x1="260" y1="252" x2="260" y2="257" stroke="#3a3a38" stroke-width="1.2"/><text x="260" y="272" font-size="11.5" fill="#55554f" font-weight="400" text-anchor="middle">20</text>
+<line x1="350" y1="252" x2="350" y2="257" stroke="#3a3a38" stroke-width="1.2"/><text x="350" y="272" font-size="11.5" fill="#55554f" font-weight="400" text-anchor="middle">30</text>
+<line x1="440" y1="252" x2="440" y2="257" stroke="#3a3a38" stroke-width="1.2"/><text x="440" y="272" font-size="11.5" fill="#55554f" font-weight="400" text-anchor="middle">40 ms</text>
+<rect x="530" y="112" width="14" height="14" fill="url(#idle)" stroke="#cfccc3"/>
+<text x="550" y="124" font-size="11.5" fill="#55554f" font-weight="400" text-anchor="start">idle</text>
+</svg>
